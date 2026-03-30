@@ -1,0 +1,24 @@
+{
+  "name": "snippy-cli",
+  "version": "1.0.0",
+  "description": "A simple CLI tool for developers to quickly save and retrieve code snippets",
+  "main": "lib/snippy.js",
+  "bin": {
+    "snippy": "./bin/snippy.js"
+  },
+  "scripts": {
+    "test": "node test.js",
+    "start": "node bin/snippy.js"
+  },
+  "keywords": [
+    "cli",
+    "snippet",
+    "developer-tools",
+    "code-snippets"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
